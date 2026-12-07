@@ -3,7 +3,7 @@
 
 Soy **Analista en Informática graduado (UNSADA)**, enfocado en el desarrollo de aplicaciones web funcionales, rápidas y adaptables. Combino experiencia práctica en desarrollo Front-End, bases de datos y más de 2 años en soporte técnico e infraestructura IT.
 
-- 💻 **Portafolio:** [facundomangin.github.io](https://facundo-mangin.netlify.app/)
+- 💻 **Portafolio:** [facundo-mangin.netlify.app](https://facundo-mangin.netlify.app/)
 - 💼 **LinkedIn:** [linkedin.com/in/facundomangin](https://www.linkedin.com/in/facundomangin/)
 - 📍 **Ubicación:** Baradero, Buenos Aires, Argentina (Disponible para modalidad remota, híbrida o presencial)
 
