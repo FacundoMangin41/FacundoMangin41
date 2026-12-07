@@ -7,11 +7,11 @@ Soy **Analista en Informática graduado (UNSADA)**, enfocado en el desarrollo de
 - 💼 **LinkedIn:** [linkedin.com/in/facundomangin](https://www.linkedin.com/in/facundomangin/)
 - 📍 **Ubicación:** Baradero, Buenos Aires, Argentina (Disponible para modalidad remota, híbrida o presencial)
 
-<br>
-
-<br>
-
 ---
+
+<br>
+
+<br>
 
 ## 🚀 Proyectos Destacados
 
